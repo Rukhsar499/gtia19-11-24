@@ -1,0 +1,6 @@
+$route['admin/salary'] = "salary/admin/salary";
+$route['admin/add-salary'] = "salary/admin/formsalary";
+$route['admin/salaryentry'] = "salary/admin/salaryentry";
+$route['admin/salaryentry/(:any)'] = "salary/admin/salaryentry/$1";
+$route['admin/edit-salary.html/(:any)'] = "salary/admin/formsalary/$1";
+$route['admin/delete-salary.html/(:any)'] = "salary/admin/deletesalary/$1";

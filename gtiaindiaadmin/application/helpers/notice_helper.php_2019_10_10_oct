@@ -1,0 +1,50 @@
+<?php
+/************************************************
+ * This helper is used for Employee Information *
+ ************************************************/
+ 
+ function getnotice()
+{
+   $CI = & get_instance();
+   $CI->load->model('front/Noticemodel');
+   $sngdetails=$CI->Noticemodel->getrecentnotice(); 
+   return $sngdetails ; 
+	
+}
+
+function getempbirthday()
+{
+   $CI = & get_instance();
+   $CI->load->model('front/Noticemodel');
+   $sngdetails=$CI->Noticemodel->getempbirthdaybydate(); 
+   return $sngdetails ; 
+	
+}
+
+function getempbirthdayMonth()
+{
+   $CI = & get_instance();
+   $CI->load->model('front/Noticemodel');
+   $sngdetails=$CI->Noticemodel->getempbirthdaybymonth(); 
+   return $sngdetails ; 
+	
+}
+
+function getnoticeMonth()
+{
+   $CI = & get_instance();
+   $CI->load->model('front/Noticemodel');
+   $sngdetails=$CI->Noticemodel->getnoticebymonth(); 
+   return $sngdetails ; 
+	
+}
+
+function getprojetidBymanagerid($id)
+{
+   $projetid="";
+   $CI = & get_instance();
+   $CI->load->model('admin/Pmrelationmodel');
+   $projetid=$CI->Pmrelationmodel->getprojetIDBYMNGR($id); 
+   return $projetid ; 
+	
+}

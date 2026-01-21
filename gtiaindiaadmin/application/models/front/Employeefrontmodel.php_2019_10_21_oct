@@ -1,0 +1,42 @@
+<?php
+class Employeefrontmodel extends CI_Model
+{
+    public function __construct()
+	{
+        parent::__construct();
+        $this->load->database();
+	}
+	
+	public function insertData($arr,$emp_id)
+        {
+			 
+			
+			if(empty($emp_id))
+			{
+        	
+        		$chk=$this->db->insert('employee_information', $arr); 
+        		if(!empty($chk))
+        		{
+        			$cid=$this->db->insert_id();
+					
+					return $cid;
+					
+				}
+             }
+			 
+			 if(!empty($emp_id))
+		   {
+			   
+			   
+			   
+        		$this->db->where('employee_ID', $emp_id);
+        		$query = $this->db->update('employee_information', $arr);
+        		if(!empty($query))
+        		{			
+        	       return $emp_id;
+				}
+				
+		   }	
+       }
+
+  }	   

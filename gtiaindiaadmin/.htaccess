@@ -1,0 +1,18 @@
+RewriteEngine On
+RewriteBase /gtiaindiaadmin
+RewriteCond %{REQUEST_URI} ^system.*
+RewriteRule ^(.*)$ /index.php/$1 [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?/$1 [L]
+
+# Cache Control Settings
+<FilesMatch ".(ico|pdf|flv|jpg|jpeg|png|gif|js|css|swf)$">
+Header set Cache-Control "max-age=31536000, public"
+</FilesMatch>
+<FilesMatch ".(xml|txt)$">
+Header set Cache-Control "max-age=31536000, public, must-revalidate"
+</FilesMatch>
+<FilesMatch ".(html|htm)$">
+Header set Cache-Control "max-age=31536000, must-revalidate"
+</FilesMatch>

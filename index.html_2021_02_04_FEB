@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <title>George Telegraph</title>
+
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/media.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="css/lightbox.min.css" rel="stylesheet">
+    <link href="css/swiper.css" rel="stylesheet">
+    <link href="css/animate.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!--Header start-->
+
+    <!--Top header start-->
+
+    <div class="contact_nav">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="time_no_con">
+                        <div class="time">
+                            <span class="phn">
+                                <a href="#">
+                                    <i class="fa fa-phone" aria-hidden="true"></i>
+                                </a>
+                            </span>
+                            <p>Call us on:</p>
+                        </div>
+                        <div class="no">
+                            <p>
+                                <a href="#">
+                                    +917604014541 / +917604014542
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="open-time">
+                        <span class="clock">
+                            <i class="fa fa-clock-o" aria-hidden="true"></i>
+                        </span>
+                        <p>Mon - Sat: 10am - 6pm</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="email_social_con">
+                        <div class="top_right ml-auto">
+                            <p>Follow Us-</p>
+                            <div class="social_icons">
+                                <a href="https://www.facebook.com/gtiaindia.org/" class="icons">
+                                    <i class="fa fa-facebook-square" aria-hidden="true"></i>
+                                </a>
+                                <a href="#" class="icons">
+                                    <i class="fa fa-instagram" aria-hidden="true"></i>
+                                </a>
+                                <a href="#" class="icons">
+                                    <i class="fa fa-linkedin-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Top header end-->
+
+    <!--Main header start-->
+
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand" href="#">
+                    <img src="images/logo.webp">
+                </a>
+                <input type="checkbox" id="click">
+                <label for="click" class="menu-btn">
+                    <i class="fa fa-bars" aria-hidden="true"></i>
+                </label>
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            About Us
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <li>
+                                <a class="dropdown-item" href="about-us.html">The Institute</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="heritage.html">Our Heritage</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="associations&accreditations.html">Associations & Accreditations</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="team-member.html">Team Members</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <li class="dropdown dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="#" id="navbarDropdownSubMenuLink" data-toggle="dropdown" aria-expanded="false">Job Guaranteed Courses
+<!--                                    <i class="fa fa-angle-right" aria-hidden="true"></i>-->
+                                </a>
+                                <ul class="submenu dropdown-menu" aria-labelledby="navbarDropdownSubMenuLink">
+                                    <li>
+                                        <a class="dropdown-item" href="professional-business-accountant.html">Professional Business Accountant</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="executive-business-accountant.html">Executive Business Accountant</a>
+                                    </li>
+
+                                </ul>
+                            </li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="#" id="navbarDropdownSubMenuLink" data-toggle="dropdown" aria-expanded="false">Certificate Courses
+<!--                                    <i class="fa fa-angle-right" aria-hidden="true"></i>-->
+                                </a>
+                                <ul class="submenu dropdown-menu" aria-labelledby="navbarDropdownSubMenuLink">
+                                    <li>
+                                        <a class="dropdown-item" href="tally.html">Tally ERP 9</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="gst.html">Goods and Service Tax</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="microsoft-office.html">Microsoft Office</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="placement.html">Placement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-us.html">Contact Us</a>
+                    </li>
+                </ul>
+                <a href="apply-form.html" class="apply-btn nav_btn">Enquire Now</a>
+            </nav>
+        </div>
+
+        <!--Main header end-->
+
+
+    </header>
+
+    <!--Header closed-->
+
+    <!--Scroll Top button-->
+    <a id="scrollToTop" class="hide" href="">
+        <i class="fa fa-arrow-circle-up"></i>
+    </a>
+    <!--Scroll Top button-->
+
+
+    <!--Whatsapp Button start-->
+
+    <div class="whatsapp_chat">
+        <a href="https://api.whatsapp.com/send?phone=917604014541&text=I'm%20interested%20to%20know%20about%20your%20courses" target="_blank">
+            <img src="images/whatsapp.svg">
+        </a>
+    </div>
+
+    <!--Whatsapp Button end-->
+
+
+    <!--Banner start-->
+
+    <section class="banner-section">
+        <div class="container">
+            <div class="banner">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="banner-left">
+                            <img src="images/banner-left.webp">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="banner-right">
+                            <h1>100%</h1>
+                            <h2>Placement Assistance</h2>
+                            <p>Successful completion of this course will give students an edge over the field and can assume placement as Junior Accounts Manager, Accounts Executive, Audit Executive, and other similar positions in any business.</p>
+                            <a href="placement.html" class="apply-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Banner end-->
+
+
+    <!--About section start-->
+
+    <section class="about-section">
+        <div class="container">
+            <div class="abt-heading-sec">
+                <h5>About Us</h5>
+                <h3>George Telegraph Institute of Accounts</h3>
+                <p>George Telegraph Institute of Accounts a unit of The George Telegraph Group, boasts of its highly qualified team of teachers who work relentlessly towards giving students the best training possible in vocational courses. Personality development and grooming sessions are organized for the students so that they have an edge when they face interviews. In addition, our Advisory Board consists of Chartered Accountants, Company Secretaries, Financial Analysts, Business Administrators, Cost and Management Accountants who provide the students with the counselling required to ensure they are ready for employment and are confident about their skill in the chosen field.</p>
+            </div>
+        </div>
+        <div class="container form_container">
+            <div class="row">
+                <div class="col-md-7">
+                    <div class="about_img-box">
+                        <img src="images/accounting-image.webp">
+                    </div>
+                </div>
+
+                <div class="col-md-5">
+                    <div class="about_content-bx">
+                        <form>
+                            <div class="row form_row">
+                                <div class="col-md-6 justify-content-center">
+                                    <label class="form_label">First Name</label>
+                                    <input type="text" class="fn" placeholder="First Name">
+                                </div>
+                                <div class="col-md-6 justify-content-center">
+                                    <label class="form_label">Last Name</label>
+                                    <input type="text" class="fn" placeholder="Last Name">
+                                </div>
+                            </div>
+                            <div class="row form_row row2">
+                                <div class="col-md-6 justify-content-center">
+                                    <label class="form_label">Phone</label>
+                                    <input type="text" class="fn" placeholder="Phone">
+                                </div>
+                                <div class="col-md-6 justify-content-center">
+                                    <label class="form_label">Email</label>
+                                    <input type="email" class="fn" placeholder="Email">
+                                </div>
+                            </div>
+                            <div class="row form_row row3">
+                                <div class="col-md-12 justify-content-center">
+                                    <label class="form_label">Notes</label>
+                                    <textarea class="msg" placeholder="Enter Message"></textarea>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="submit-button">
+                        <a href="#" class="btn george-grp_btn frm_submit_btn">Submit</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!--About section end-->
+
+
+    <!--Course section start-->
+
+    <section id="slider">
+        <div class="container">
+            <div class="slider-header">
+                <h3>Job Guaranteed & Certificate Courses</h3>
+            </div>
+        </div>
+
+        <div class="container owl_container">
+            <div class="owl-carousel owl-theme" id="one">
+                <div class="item">
+                    <div class="card course_card" style="width: 95%; height: 340px;">
+                        <img src="images/course-1.webp" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title crd-hding">Professional Business Accountant</h5>
+                            <p class="card-text crd-btls">Duration: 12 Months</p>
+                            <div class="card-rating">
+                                4.9
+                                <span class="rating">
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                </span>
+                                (35)
+                            </div>
+                            <a href="professional-business-accountant.html" class="apply-btn vd">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card course_card" style="width: 95%; height: 340px;">
+                        <img src="images/course-2.webp" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title crd-hding">Executive Business Accountant</h5>
+                            <p class="card-text crd-btls">Duration: 9 Months</p>
+                            <div class="card-rating">
+                                4.9
+                                <span class="rating">
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                </span>
+                                (29)
+                            </div>
+                            <a href="executive-business-accountant.html" class="apply-btn vd">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card course_card" style="width: 95%; height: 340px;">
+                        <img src="images/course-3.webp" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title crd-hding">Certificate Course in Tally 9 ERP</h5>
+                            <p class="card-text crd-btls">Duration: 3 Months</p>
+                            <div class="card-rating">
+                                4.9
+                                <span class="rating">
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                </span>
+                                (45)
+                            </div>
+                            <a href="tally.html" class="apply-btn vd">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card course_card" style="width: 95%; height: 340px;">
+                        <img src="images/course-4.webp" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title crd-hding">Certificate Course In Goods & Service Tax</h5>
+                            <p class="card-text crd-btls">Duration: 2 Months</p>
+                            <div class="card-rating">
+                                4.9
+                                <span class="rating">
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                </span>
+                                (37)
+                            </div>
+                            <a href="gst.html" class="apply-btn vd">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card course_card" style="width: 95%; height: 340px;">
+                        <img src="images/course-2.webp" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title crd-hding">Certificate Course In Microsoft Office</h5>
+                            <p class="card-text crd-btls">Duration: 2 Months</p>
+                            <div class="card-rating">
+                                4.9
+                                <span class="rating">
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                    <i class="fa fa-star" aria-hidden="true"></i>
+                                </span>
+                                (52)
+                            </div>
+                            <a href="microsoft-office.html" class="apply-btn vd">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!--Course section end-->
+
+
+    <!--Testimonial section start-->
+
+    <!--<section class="testimonial-section">
+        <div class="container">
+            <div class="tesimonial-slider-con">
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide ">
+                            <div class="testi_content">
+                                <div class="cmntator-bx">
+                                    <div class="cmntator-imgBx">
+                                        <img src="images/comment-1.webp">
+                                    </div>
+                                    <h3>Board Of Directors</h3>
+                                    <p>GIID is an enterprising step towards actual introduction of various courses updating its application and correct method of education in present world of design.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide ">
+                            <div class="testi_content">
+                                <div class="cmntator-bx">
+                                    <div class="cmntator-imgBx">
+                                        <img src="images/comment-1.webp">
+                                    </div>
+                                    <h3>Board Of Directors</h3>
+                                    <p>GIID is an enterprising step towards actual introduction of various courses updating its application and correct method of education in present world of design.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide ">
+                            <div class="testi_content">
+                                <div class="cmntator-bx">
+                                    <div class="cmntator-imgBx">
+                                        <img src="images/comment-1.webp">
+                                    </div>
+                                    <h3>Board Of Directors</h3>
+                                    <p>GIID is an enterprising step towards actual introduction of various courses updating its application and correct method of education in present world of design.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+
+                </div>
+            </div>
+        </div>
+    </section>-->
+
+    <!--Testimonial section end-->
+
+    <!--Student testimonial start-->
+
+
+
+    <!--Student testimonial start-->
+
+<!--
+    <section class="student-testimonial">
+        <div class="container">
+            <h3 class="st_tst_hd">Student Testimonial</h3>
+        </div>
+        <div class="testi_container">
+            <div class="container">
+                <div class="owl-carousel owl-theme" id="two">
+                    <div class="item">
+                        <div class="student-slider">
+                            <div class="row st_row">
+                                <div class="col-md-6 st_pd">
+                                    <div class="student_content">
+                                        <h3>Our Happy Students</h3>
+                                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 st_pd">
+                                    <div class="student_comment">
+                                        <div class="st_cmt_con">
+                                            <div class="st_cmtr">
+                                                <img src="images/student-1.webp">
+                                            </div>
+                                            <div class="st_cmt_hd">
+                                                <h3>Samira Manna</h3>
+                                                <h4>Placed in IBM</h4>
+                                            </div>
+                                        </div>
+                                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                                            <br><br>
+                                            when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuriesLorem Ipsum is simply dummy text of the printi</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="student-slider">
+                            <div class="row st_row">
+                                <div class="col-md-6 st_pd">
+                                    <div class="student_content">
+                                        <h3>Our Happy Students</h3>
+                                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 st_pd">
+                                    <div class="student_comment">
+                                        <div class="st_cmt_con">
+                                            <div class="st_cmtr">
+                                                <img src="images/reviewer-3.webp">
+                                            </div>
+                                            <div class="st_cmt_hd">
+                                                <h3>Rahul Agarwal</h3>
+                                                <h4>Placed in Accenture</h4>
+                                            </div>
+                                        </div>
+                                        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
+                                            <br><br>
+                                            The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+-->
+
+    <!--Student testimonial End-->
+    
+    
+    <!--Video testimonial End-->
+    
+    <!--<section class="video-testimonial">
+        <div class="container">
+            <h3>Our Videos</h3>
+        </div>
+        <div class="container">
+            <div class="owl-carousel owl-theme" id="three">
+                <div class="item">
+                    <div class="video-slide">
+                        <img src="images/video_img-1.jpg">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="video-slide">
+                        <img src="images/video_img-2.jpg">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="video-slide">
+                        <img src="images/video_img-3.jpg">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="video-slide">
+                        <img src="images/video_img-1.jpg">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="video-slide">
+                        <img src="images/video_img-2.jpg">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="video-slide">
+                        <img src="images/video_img-3.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>-->
+
+    <!--Video testimonial end-->
+
+    <!--Partner section start-->
+
+    <section class="partner-section">
+        <div class="container">
+            <h3>Our Placement Partners</h3>
+        </div>
+        
+        <div class="container">
+            <div class="owl-carousel owl-theme" id="three">
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-1.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-2.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-3.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-4.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-5.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-6.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-7.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-8.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-9.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-10.webp">
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="brand-slide">
+                        <img src="images/partner-11.webp">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--<div class="container"> 
+            <div class="row">
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-1.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-2.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-3.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-4.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-5.webp">
+                    </div>
+                </div>
+            </div>
+            <div class="row prt_row2">
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-6.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-7.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-8.webp">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-9.webp">
+                    </div>
+                </div>
+                <div class="option_col">
+                    <div class="partner-imgbx">
+                        <img src="images/icons/partner-10.webp">
+                    </div>
+                </div>
+            </div>
+        </div>
+-->
+    </section>
+
+    <!--Partner section end-->
+
+    <!--Footer Start-->
+
+
+    <section id="footer-section">
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="subs-content">
+                        <h3>Sign Up</h3>
+                        <p>for Our Newsletter</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="subs-button">
+                        <form>
+                            <input type="text" placeholder="Enter your email" class="em_sub">
+                            <a href="#" class="btn submit_btn">Submit Now</a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-12 col-sm-12">
+                    <div class="footer-clmn footer-clmn1">
+                        <div class="footer-logo">
+                            <p class="ft_hd">Why GTIA?</p>
+                        </div>
+                        <ul class="quick-link">
+                            <li class="ql">
+                                <a href="about-us.html">About Us</a>
+                            </li>
+                            <li class="ql">
+                                <a href="heritage.html">Heritage</a>
+                            </li>
+                            <li class="ql">
+                                <a href="contact-us.html">Location</a>
+                            </li>
+                            <li class="ql">
+                                <a href="team-member.html">Team Members</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12 col-sm-12">
+                    <div class="footer-clmn">
+                        <div class="footer-logo">
+                            <p class="ft_hd">Courses We Offer</p>
+                        </div>
+                        <ul class="quick-link">
+                            <li class="ql">
+                                <a href="professional-business-accountant.html">Professional Business Accountant</a>
+                            </li>
+                            <li class="ql">
+                                <a href="executive-business-accountant.html">Executive Business Accountant</a>
+                            </li>
+                            <li class="ql">
+                                <a href="tally.html">Certificate Course in Tally ERP 9</a>
+                            </li>
+                            <li class="ql">
+                                <a href="microsoft-office.html">Certificate Course in Microsoft Office</a>
+                            </li>
+                            <li class="ql">
+                                <a href="gst.html">Certificate Course in Goods & Service Tax (GST)</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12 col-sm-12">
+                    <div class="footer-clmn">
+                        <div class="footer-logo">
+                            <p class="ft_hd">Other Group Initiatives</p>
+                        </div>
+                        <p>The George Telegraph Training Institute</p>
+                        <p>George Group of Colleges</p>
+                        <p>George Telegraph Film and Television Institute</p>
+                        <p>George School of Competitive Exams</p>
+                        <p>George Telegraph Sports Club</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12 col-sm-12">
+                    <div class="footer-clmn">
+                        <div class="social_con">
+                            <p class="ft_hd">Follow Us</p>
+                            <div class="social_icons">
+                                <a href="https://www.facebook.com/gtiaindia.org/" class="icons">
+                                    <i class="fa fa-facebook-square" aria-hidden="true"></i>
+                                </a>
+                                <a href="#" class="icons">
+                                    <i class="fa fa-instagram" aria-hidden="true"></i>
+                                </a>
+                                <a href="#" class="icons">
+                                    <i class="fa fa-linkedin-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                            <h3 class="branch">Sealdah (Main Campus)</h3>
+                            <p>136, BB Ganguly Street,<br>
+                            Lebutala, Bowbazar,<br> 
+                            Kolkata - 700012</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer_end">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <p class="ft_end_txt ft_txt1">TERMS AND CONDITIONS</p>
+                    </div>
+                    <div class="col-md-3">
+                    </div>
+                    <div class="col-md-6">
+                        <p class="ft_end_txt">COPYRIGHT © GEORGE TELEGRAPH INSTITUTE OF ACCOUNTS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--Footer End-->
+
+
+
+    <script src="js/jQuery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/lightbox-plus-jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/my-script.js"></script>
+
+    <!--Counter Js-->
+    <script src="http://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+
+
+    <script>
+        $(document).ready(function() {
+            var one = $("#one");
+            var two = $("#two");
+            var three = $("#three");
+            one.owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                autoplayHoverPause: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 4
+                    }
+                }
+            })
+            two.owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                autoplay: true,
+                touchDrag: false,
+                mouseDrag: false,
+                animateIn: 'fadeIn',
+                autoplayTimeout: 3000,
+                autoplayHoverPause: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            })
+            three.owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                autoplayHoverPause: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 3
+                    },
+                    1000: {
+                        items: 6
+                    }
+                }
+            })
+        });
+
+    </script>
+
+    <!-- Initialize Swiper -->
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper('.swiper-container', {
+            pagination: {
+                el: '.swiper-pagination',
+                dynamicBullets: true,
+            },
+            loop: true,
+            autoplay: true,
+            autoplayDisableOnInteraction: true,
+        });
+        $(".swiper-container").hover(function() {
+            (this).swiper.autoplay.stop();
+        }, function() {
+            (this).swiper.autoplay.start();
+        });
+    </script>
+
+
+    <script>
+        jQuery(document).ready(function($) {
+            $('.counter').counterUp({
+                delay: 10,
+                time: 1000
+            });
+        });
+
+    </script>
+
+
+<!--
+    <script>
+        // Prevent closing from click inside dropdown
+        $(document).on('click', '.dropdown-menu', function(e) {
+            e.stopPropagation();
+        });
+
+        // make it as accordion for smaller screens
+        if ($(window).width() < 992) {
+            $('.dropdown-menu a').click(function(e) {
+                e.preventDefault();
+                if ($(this).next('.submenu').length) {
+                    $(this).next('.submenu').toggle();
+                }
+                $('.dropdown').on('hide.bs.dropdown', function() {
+                    $(this).find('.submenu').hide();
+                })
+            });
+        }
+
+    </script>
+-->
+    
+    <script>
+        
+        $('.dropdown-menu a.dropdown-toggle').on('click', function(e) {
+  if (!$(this).next().hasClass('show')) {
+    $(this).parents('.dropdown-menu').first().find('.show').removeClass("show");
+  }
+  var $subMenu = $(this).next(".dropdown-menu");
+  $subMenu.toggleClass('show');
+
+
+  $(this).parents('li.nav-item.dropdown.show').on('hidden.bs.dropdown', function(e) {
+    $('.dropdown-submenu .show').removeClass("show");
+  });
+
+
+  return false;
+});
+    </script>    
+
+</body>
+
+</html>

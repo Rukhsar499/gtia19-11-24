@@ -1,0 +1,98 @@
+<?php
+class Jobassignedmodel extends CI_Model
+{
+    public function __construct()
+	{
+        parent::__construct();
+        $this->load->database();
+	}
+    
+	
+	 
+
+       
+
+        public function insertjob($arr)
+
+        {
+
+           
+                $chk=$this->db->insert('tbl_job_assigned', $arr);
+
+                if(!empty($chk))
+
+                {
+
+                    $cid=$this->db->insert_id();
+
+                    return $cid;
+
+                   
+
+                }
+
+         }
+
+       
+
+        public function updatejob($arr,$id)
+
+        {
+
+                $this->db->where('job_id', $id);
+
+                $query = $this->db->update('tbl_job_assigned', $arr);
+
+                if(!empty($query))
+
+                {           
+
+                   return 1;
+
+                }
+
+        }
+		
+		public function updateworkstatusstart($job_id,$schedule_date,$user_id){
+			
+			$workstatus=array();
+			$workstatus['workschedule_status']='1';
+			
+			$this->db->where('workscheduleunique_ID', $job_id);
+			$query = $this->db->update('field_work_schedule', $workstatus);
+
+                if(!empty($query))
+
+                {           
+
+                   return 1;
+
+                }
+			
+			
+		}
+		
+		public function updateworkstatusend($job_id,$schedule_date,$user_id){
+			
+			$workstatus=array();
+			$workstatus['workschedule_status']='2';
+			
+			$this->db->where('workscheduleunique_ID', $job_id);
+			$query = $this->db->update('field_work_schedule', $workstatus);
+
+                if(!empty($query))
+
+                {           
+
+                   return 1;
+
+                }
+			
+			
+		}
+		
+		
+		
+		
+		
+}

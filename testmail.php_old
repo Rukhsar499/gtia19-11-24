@@ -1,0 +1,30 @@
+<?php
+class phpmailer {
+    public function sendMail($email, $message, $subject)
+    {
+        require_once('PHPMailer/PHPMailer.php');
+        require_once('PHPMailer/SMTP.php');
+        require_once('PHPMailer/POP3.php');
+        $mail = new PHPMailer();
+        $mail->isSMTP();
+        $mail->SMTPDebug = 0;
+        $mail->SMTPAuth = true;
+        $mail->SMTPSecure = "ssl";
+        $mail->Host = "smtp.gtiaindia.org";
+        $mail->Port = 25;
+        $mail->addAddress($email);
+        $mail->Username = "enquiry@gtiaindia.org";
+        $mail->Password = "India#123";
+        $mail->setFrom('enquiry@gtiaindia.org', 'Alias');
+        $mail->addReplyTo("enquiry@gtiaindia.org", "Alias");
+        $mail->Subject = $subject;
+        $mail->msgHTML($message);
+        $mail->send();
+    }
+}
+$email_send = new phpmailer();
+$user_email="bithin.moulick@rtns.in";
+$message="test";
+$subject="test";
+$email_send->sendMail($user_email,$message,$subject);
+?>

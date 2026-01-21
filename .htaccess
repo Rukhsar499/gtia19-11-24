@@ -1,0 +1,23 @@
+RewriteCond %{THE_REQUEST} ^.*/index\.html 
+RewriteRule ^(.*)index.html$ /$1 [R=301,L]
+
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} !^www\.(.*)$ [NC]
+RewriteRule ^(.*)$ http://www.%{HTTP_HOST}/$1 [R=301,L]
+
+RewriteCond %{HTTPS} on
+RewriteCond %{HTTP_HOST} !^www\.(.*)$ [NC]
+RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
+
+RewriteEngine On 
+RewriteCond %{HTTPS} off 
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R,L=301]
+
+
+redirect 301 /professional-business-accountant.html https://www.gtiaindia.org/professional-business-accountant-course.html
+redirect 301 /executive-business-accountant.html https://www.gtiaindia.org/executive-business-accountant-course.html
+redirect 301 /associations&accreditations.html https://www.gtiaindia.org/associations-accreditations.html
+redirect 301 /tally.html https://www.gtiaindia.org/tally-erp-course.html
+redirect 301 /gst.html https://www.gtiaindia.org/gst-goods-and-services-tax-course.html
+redirect 301 /microsoft-office.html https://www.gtiaindia.org/microsoft-office-course.html
+redirect 301 /privacy&policy.html https://www.gtiaindia.org/privacy-policy.html

@@ -1,0 +1,41 @@
+<?php
+/************************************************
+ * This helper is used for Employee Information *
+ ************************************************/
+ 
+ function sinempinfo($employee_ID)
+{
+   $CI = & get_instance();
+   $CI->load->model('admin/employeemodel');
+   $sngdetails=$CI->employeemodel->getEmployee($employee_ID); 
+   return $sngdetails ; 
+	
+}
+
+function scanimageDetailsEmp($employee_ID)
+{
+   $CI = & get_instance();
+   $CI->load->model('front/Imagesmodel');
+   $sngdetails=$CI->Imagesmodel->scanimageDetails($employee_ID); 
+   return $sngdetails ; 
+	
+}
+
+function get_employeeidbyprojectmanager($managerid)
+{
+   $CI = & get_instance();
+   $CI->load->model('admin/Projectmanagermodel');
+   $employeeid=$CI->Projectmanagermodel->getprojectmanagerEmployeeID($managerid); 
+   return $employeeid ; 
+	
+}
+
+function getdownloadimage($employee_ID){
+	$downloaddetails="";
+	$CI = & get_instance();
+   $CI->load->model('admin/employeemodel');
+   $downloaddetails=$CI->employeemodel->getdownloadimagebyempid($employee_ID); 
+   return $downloaddetails ;
+	
+	
+}

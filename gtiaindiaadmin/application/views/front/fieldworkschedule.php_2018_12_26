@@ -1,0 +1,407 @@
+ 
+<link href="<?php echo $this->config->item('base_url');?>assets/front/css/jquery-ui.css" rel="stylesheet">
+
+
+<script src="<?php echo $this->config->item('base_url');?>assets/front/js/jquery-ui.js"></script>
+<style>
+.asteriskField{
+   
+    color : #dd0000;
+   
+}
+</style>
+
+<?php
+$result = $this->session->userdata('user_logged_in');
+?>
+
+<div class="container">
+ <button class="btn btn-info" type="button" name="reset" onclick="balam()";>
+												<i class="ace-icon fa fa-undo bigger-110"></i>
+												Back
+											</button>
+  
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Field Work</h4>
+        </div>
+        <div class="modal-body">
+		<!---  ###################### ADD FIELD WORK ###############---->
+		
+		<form role="form" action="<?php echo base_url('Workschedulefront/empworkschedulecreate');?>" method="post" name="char" enctype="multipart/form-data" >
+				  <input type="hidden" name="portal_id" value="<?php if(!empty($result['portal_id'])) echo htmlspecialchars($result['portal_id']) ?>">
+				  <input type="hidden" name="employee_ID" id="employee_ID" value="<?php if(!empty($result['employee_ID'])) echo htmlspecialchars($result['employee_ID']) ?>">
+				  <input type="hidden" name="project_id" id="project_id" value="<?php if(!empty($result['project_id'])) echo htmlspecialchars($result['project_id']) ?>">
+				  <input type="hidden" name="manager_id" id="manager_id" value="<?php if(!empty($result['manager_id'])) echo htmlspecialchars($result['manager_id']) ?>">
+				  <input type="hidden" name="project" id="project" value="<?php if (!empty($result['project'])) echo htmlspecialchars($result['project']); ?>">
+					<input type="hidden" name="project_head" id="project_head" value="<?php if (!empty($result['project_head'])) echo htmlspecialchars($result['project_head']); ?>">
+					<input type="hidden" name="name" id="name" value="<?php if (!empty($result['name'])) echo htmlspecialchars($result['name']); ?>">
+					<input type="hidden" name="workschedule_ID" id="workschedule_ID" value="">
+				  
+                    <!-- text input -->
+                   <div class="col-md-12">&nbsp;</div>
+	               
+				   
+					
+                    <div class="col-md-6">
+                       <label> State Name </label>
+                     
+                      <select name="state_name" id="state_name" class="form-control" required>
+					 <option value="">Please select </option>
+					 
+					   <?php
+						  if(!empty($state))
+						  {
+							  //echo "<pre>";
+							  //print_r($state);
+							  //echo "</pre>";
+						   foreach($state as $stloc)
+						   { 
+						  ?>
+					        <option value="<?php echo $stloc->statename ; ?>" ><?php echo $stloc->statename; ?></option>
+					  <?php
+						   }
+						  }
+						  ?>
+					 
+				   </select>
+                    </div>
+					
+					<div class="col-md-6">
+                      <label> Branch Name<span class="asteriskField">
+				     *
+				   </span></label>
+                     <select name="branch_name" id="branch_name" class=" form-control" required>
+					 <option value="">Please select </option>
+					 
+					 <?php
+						  if(!empty($city))
+						  {
+							 
+						   foreach($city as $stloc)
+						   { 
+						  ?>
+					        <option value="<?php echo $stloc->cityname ; ?>" ><?php echo $stloc->cityname; ?></option>
+					  <?php
+						   }
+						  }
+						  ?>
+					
+                     </select>
+                    </div>
+					
+					<div class="col-md-6">
+                     <label> Employee Name<span class="asteriskField">
+				        *
+				   </span></label>
+                     
+                      <input type="text" class="form-control" name="employee_name" id="employee_name" value="<?php if (!empty($result['name'])) echo htmlspecialchars($result['name']); ?>"  required>
+                    </div>
+					
+					<div class="col-md-6">
+                      <label> Employee Code<span class="asteriskField">
+				        *
+				   </span></label>
+                     
+                      <input type="text" class="form-control" name="employee_code" id="employee_code" value="<?php if(!empty($result['portal_id'])) echo htmlspecialchars($result['portal_id']) ?>"  required>
+                    </div>
+					
+					<div class="col-md-6">
+                     <label>Schedule Date<span class="asteriskField">
+				        *
+				   </span></label>
+                     
+                      <input type="text" class="form-control datepicker" name="From_Date" id="From_Date" placeholder="From Date"  value=""   required/>
+                    </div>
+					
+	
+	
+	<div class="col-md-6">
+     <label> Work Assingned<span class="asteriskField">
+				        *
+				   </span></label>
+                     
+                      <p><textarea name="work_assing" id="work_assing" rows="8" cols="12" style="width: 401px; height: 78px;"></textarea></p>
+	  
+    </div>
+	
+	<div class="col-md-6">
+                      <label> Work Finish<span class="asteriskField">
+				        *
+				   </span></label>
+                     
+                      <p><textarea name="work_finish" id="work_finish" rows="8" cols="12" style="width: 401px; height: 78px;"></textarea></p>
+                    </div>
+                    
+                   <div class="col-md-12">&nbsp;</div>
+	
+	
+	<div class="col-md-6">
+
+							<input type="hidden" name="action" value="Empadd"	/>	
+                            <input type="hidden" name="id" value="" />
+									<div class="clearfix form-actions">
+										<div class="col-md-offset-3 col-md-9">
+											<button class="btn btn-info productsubmit" type="submit" name="submit">
+												<i class="ace-icon fa fa-check bigger-110 "></i>
+												Submit
+											</button>
+
+											&nbsp; &nbsp; &nbsp;
+											
+										</div>
+									</div>
+									</div>
+                  </form>
+<!------------################## END FIELD WORK #######################----->
+          
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="contain">
+	<section>
+	<div class="col-md-12"><p class="two"> View Work schedule List </p></div>
+	<table class="table table-bordered">
+    <thead>
+        <tr>
+        <th>Schedule Date</th>
+        <th>Work Assing</th>
+        <th>Work Status</th>
+		<th>View</th>
+        </tr>
+    </thead>
+    <tbody>
+	<?php
+	  
+	  $workscheduledetails=monthlyworkschedule($result['employee_ID'],$result['project_id'],$result['manager_id']);
+	  
+	  if(!empty($workscheduledetails))
+	  {	  
+	  foreach($workscheduledetails as $workschedule)
+	  {
+	  ?>
+       <tr>
+        <td><?php echo getreginedatef($workschedule->schedule_date) ;?></td>
+        
+		<td><?php echo $workschedule->work_assing ;?></td>
+        <td>
+		<?php
+							if($workschedule->workschedule_status==0)
+							{	
+							?>
+							<button type="button" class="btn btn-warning"  disabled>Pending</button>
+							<?php
+							}
+							?>
+							<?php
+							if($workschedule->workschedule_status==1)
+							{	
+							?>
+							<button type="button" class="btn btn-success" disabled>Approved</button>
+							<?php
+							}
+							?>
+							<?php
+							if($workschedule->workschedule_status==2)
+							{	
+							?>
+							<button type="button" class="btn btn-danger" disabled>Rcjected</button>
+							<?php
+							}
+							?>
+							<?php
+							if($workschedule->workschedule_status==3)
+							{	
+							?>
+							<button type="button" class="btn btn-info" disabled>Assinged</button>
+							<?php
+							}
+							?>
+		</td>
+		<td>
+		                   <?php
+							if($workschedule->workschedule_status==3)
+							{	
+							?>
+		<button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal" onclick="viewworkdetails('<?php echo $workschedule->workschedule_ID ;?>','<?php echo $workschedule->schedule_date ?>')">Work Details</button>
+		                 <?php
+							}
+							?>
+		</td>
+      </tr>
+      <?php
+	  }
+	  }
+	  ?>
+      
+    </tbody>
+  </table>
+	</section>
+	</div>
+<style> #error_div{position: relative; color: #dd0000; padding: 10px 0px;}
+        .imgwrapper ul{
+
+        }
+        .imgwrapper li{
+          list-style: none;float: left;margin: 10px;position: relative;
+        }
+        .imgwrapper li a{
+              position: absolute;
+            top: -12px;
+            right: 0px;
+        }
+        </style>
+		
+		<style>
+			p.two {
+					outline-style: double;
+					outline-color: green;
+					outline-width: 3px;
+					font-weight:bold;
+                   }
+          </style>	
+	
+	
+	
+
+	         <script>
+	           function balam(){
+				  
+				window.location.href='<?php echo $this->config->item('base_url')?>employee_attendance';
+			  }
+			  </script>
+			  <script>
+  jQuery( function($) {
+   // $( ".datepicker" ).datepicker();
+	
+	$("#From_Date").datepicker({
+
+	        numberOfMonths: 1,
+
+	        onSelect: function(selected) {
+
+	          $("#To_Date").datepicker("option","minDate", selected)
+
+	        }
+
+	    });
+
+	    $("#To_Date").datepicker({
+          
+	        numberOfMonths: 1,
+
+	        onSelect: function(selected) {
+
+	           $("#From_Date").datepicker("option","maxDate", selected)
+
+	        }
+           
+	    }); 
+		 
+  } );
+  
+  function calcDiff() {
+            var d1 = $('#From_Date').datepicker('getDate');
+            var d2 = $('#To_Date').datepicker('getDate');
+            var diff = 0;
+            if (d1 && d2) {
+                  diff = Math.floor((d2.getTime() - d1.getTime()) / 86400000); // ms per day
+            }
+            //$('#calculated').val(diff);
+			alert(diff);
+      }
+  </script>
+  <script>
+  setInterval(alertFunc, 1000);
+  function alertFunc(){
+	  
+	  var firstDate=$("#From_Date").val();
+      var secondDate=$("#To_Date").val();
+	  if(firstDate!="" && secondDate!=""){
+      var startDay = new Date(firstDate);
+                  var endDay = new Date(secondDate);
+                  var millisecondsPerDay = 1000 * 60 * 60 * 24;
+
+                  var millisBetween = endDay.getTime()- startDay.getTime();
+                  var days = millisBetween / millisecondsPerDay;
+                  var totaldays=Math.floor(days)+1;
+                  // Round down.
+                 $("#num_working_day").val(totaldays);
+	  }				 
+  }
+</script>
+  
+  <script>
+/*function showDays(firstDate,secondDate){
+                
+            var firstDate=$("#From_Date").val();
+            var secondDate=$("#To_Date").val();	
+
+             if(firstDate==""){
+				 
+				alert("PLease Enter your From Date ") 
+			 }			
+
+                  var startDay = new Date(firstDate);
+                  var endDay = new Date(secondDate);
+                  var millisecondsPerDay = 1000 * 60 * 60 * 24;
+
+                  var millisBetween = endDay.getTime()- startDay.getTime();
+                  var days = millisBetween / millisecondsPerDay;
+                  var totaldays=Math.floor(days);
+                  // Round down.
+                 $("#num_working_day").val(totaldays);
+				  
+
+              }*/
+			  </script>
+			  <script>
+			  function viewworkdetails(ID,schedule_date){
+				  
+				  
+				  //alert(schedule_date);
+				  
+				  
+    $.post('<?php echo base_url().'Workschedulefront/getempworkschedule' ?>',
+            {
+          ID : ID,
+		  schedule_date:schedule_date
+        
+            },function(data,status)
+            {
+               //alert(data);
+                if(data){
+					
+				var arr=data.split('|');
+
+                  var dam=arr[3].split('-');
+                  var datr=dam[1]+'/'+dam[2]+'/'+dam[0];				  
+                    
+                $("#workschedule_ID").val(arr[0]); 
+                $("#work_assing").val(arr[4]);
+                $("#From_Date").val(datr);
+                $("#state_name").val(arr[1]);
+                $("#branch_name").val(arr[2]);  				
+    
+                 }
+                    else
+                    {
+                    alert('No project found for this Manager');    
+                    }
+                });
+
+			  }
+			  </script>
+			 

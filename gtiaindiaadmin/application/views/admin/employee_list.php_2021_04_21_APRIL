@@ -1,0 +1,118 @@
+<section class="content-header">
+          <h1>
+          Employee List
+            <small>Control Panel</small>
+          </h1>
+        </section>
+
+        <!-- Main content -->
+        <section class="content">
+          <div class="row">
+            <div class="col-xs-12">
+              <div class="box">
+			  <?php if($this->session->userdata('admin_type') != 'manager'){?>
+                <div class="box-header">
+                  <input type="button" class="btn btn-primary" value="Add Employee" onclick="window.location.href='<?php echo $this->config->item('base_url');?>admin/add_employee.php'" />
+                </div>
+			  <?php } ?>
+				<!-- /.box-header -->
+                <div class="box-body">
+                  <table id="example1" class="table table-bordered table-striped">
+                    <thead>
+                      <tr>
+					  <th style="display:none;">EMP ID</th>
+					    <th>Portal Id</th>
+						<th>Password</th>
+                        <th>Name</th>
+						<th>Mobile</th>
+						 <th>Email</th>
+                        <!--<th>Father Name</th>
+                        <th>Email</th>
+						
+						
+                        
+						<th>Adhaar</th>
+						 <th>Pan</th>----->
+						 <th>Project Name</th>
+						 <th>Project Head</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <?php
+                      if(!empty($allemployeelist))
+                      {
+                       foreach($allemployeelist as $row)
+                       {
+                          
+                       ?> 	
+                        <tr>
+						<td style="display:none;"><?php echo $row->employee_ID;?></td>
+						  <td><?php echo $row->	portal_id;?></td>
+						  <td><?php echo $row->	password;?></td>
+                          <td><?php echo $row->name;?></td>
+						  <td><?php echo $row->mobile;?></td>
+						  <!---<td><?php // echo $row->fname;?></td> ------>
+						  <td><?php  echo $row->email;?></td>
+						  
+						  
+						  
+						  <!---<td><?php //echo $row->adhaar;?></td>
+                          <td><?php // echo $row->pan;?></td>------>
+						  <td><?php echo $row->project ;?></td>
+                          <td><?php echo $row->project_head;?></td>
+                         
+                         <td><a href="<?php echo $this->config->item('base_url');?>admin/edit-employee.html/<?php echo urlencode(base64_encode($row->employee_ID));?>"><span><i class="fa fa-pencil"></i></span></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="memdel<?php echo $row->employee_ID;?>" href="<?php echo $this->config->item('base_url');?>admin/delete-employee.html/<?php echo urlencode(base64_encode($row->employee_ID));?>" ></a><span onClick='balam(<?php echo $row->employee_ID;?>);'><i class="fa fa-times"></i></span></td>
+                          <!---<td><a href="<?php //echo $this->config->item('base_url');?>admin/edit-employee.html/<?php //echo urlencode(base64_encode($row->employee_ID));?>"><span><i class="fa fa-pencil"></i></span></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="<?php //echo $this->config->item('base_url');?>admin/delete-employee.html/<?php echo urlencode(base64_encode($row->employee_ID));?>" onClick=confirm('Are you sure want to delete ?');><span><i class="fa fa-times"></i></span></a></td>--->
+                        </tr>
+                        <?php
+                       }
+                      }
+                      ?>
+                    </tbody>
+                    <tfoot>
+                       <tr>
+					    <th style="display:none;">EMP ID</th>
+					    <th>Portal Id</th>
+						<th>Password</th>
+                        <th>Name</th>
+						<th>Mobile</th>
+                       <!--- <th>Father Name</th>
+                        <th>Email</th>
+						
+						
+                        <th>Mobile</th>
+						<th>Adhaar</th>
+						 <th>Pan</th>--->
+						 <th>Project Name</th>
+						 <th>Project Head</th>
+                        <th>Action</th>
+                      </tr>
+                    </tfoot>
+                  </table>
+                </div><!-- /.box-body -->
+              </div><!-- /.box -->
+            </div><!-- /.col -->
+          </div><!-- /.row -->
+        </section><!-- /.content -->
+		
+		<script>
+		function balam(ID){
+			
+			if (confirm('Are you sure?')) {
+      var url = $('#memdel'+ID).attr('href');
+      //$('#content').load(url);
+	   window.location.href=url;
+    }
+		}
+		$(document).ready(function() {
+  $('#memdel').click(function() {
+    if (confirm('Are you sure?')) {
+      var url = $(this).attr('href');
+     
+	  //alert(url);
+    }
+  });
+});
+		</script>
+     

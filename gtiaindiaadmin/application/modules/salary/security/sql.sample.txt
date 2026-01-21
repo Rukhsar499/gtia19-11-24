@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS salary (
+  id int(11) NOT NULL AUTO_INCREMENT,
+  name varchar(255) NOT NULL,
+  code varchar(255) NOT NULL,
+  rs varchar(255) NOT NULL,
+  image varchar(255) NOT NULL,
+  PRIMARY KEY (id)
+  ) ENGINE=InnoDB  DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;

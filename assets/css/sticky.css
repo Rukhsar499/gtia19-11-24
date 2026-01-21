@@ -1,0 +1,109 @@
+.bottom-button{
+	display: none;
+}
+.submit-button{
+    text-align: center;
+}
+h3{
+    font-size: 22px;
+}
+@media screen and (max-width: 767px) {
+.bottom-button{
+	display: block;
+	position: fixed;
+	z-index: 999;
+	bottom: 0;
+	left: 50%;
+	transform: translate(-50%, 0);
+	display: flex;
+	width: 100%;
+ }
+.modal {
+    position: fixed;
+    top: 80px;
+}
+ .phone-btn{
+  background: #000091;
+  font-size: 25px;
+  width: 120px;
+  border: none;
+  padding: 5px;
+  border: 1px solid #fff;
+ } 
+ .whatsapp-btn{
+  background: #000091;
+  font-size: 25px;
+  width: 120px;
+  border: none;
+  padding: 5px;
+  border: 1px solid #fff;
+ } 
+ .apply-btn{
+  background: #000091;
+  font-size: 15px;
+  width: 180px;
+  color: #fff;
+  border: none;
+  padding: 5px;
+  border: 1px solid #fff;
+  border-radius: 0px;
+  margin: 0;
+ }
+ .whatsapp_chat{
+    display: none;
+}
+.footer_end {
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    padding: 18px 0;
+    margin-bottom: 30px;
+}
+#scrollToTop {
+    font-size: 3em;
+    color: #555;
+    position: fixed;
+    z-index: 1111;
+    left: 40px;
+    bottom: 60px;
+    transition: all .5s ease;
+}
+h1 {
+    font-size: 22px;
+}
+h2 {
+    font-size: 18px;
+}
+h3{
+  font-size: 16px;  
+}
+.heritage-section {
+  margin: 30px 0;
+}
+p{
+ font-size: 14px !important;  
+}
+ul,li{
+  font-size: 14px !important;  
+}
+.navbar-nav {
+        position: fixed;
+        top: 70px;
+        left: -105%;
+         height: 100vh;
+}
+
+.address-box h2 {
+    font-size: 20px;
+}
+.placement-banner img {
+   margin-top: 20px;
+}
+.contact_form-box {
+   margin-bottom: 20px;
+}
+button::before {
+border: none; 
+box-shadow: none;
+}
+}

@@ -1,0 +1,6 @@
+$route['admin/contactlist'] = "contact/admin/contact";
+$route['admin/add-contact'] = "contact/admin/formcontact";
+$route['admin/contactentry'] = "contact/admin/contactentry";
+$route['admin/contactentry/(:any)'] = "contact/admin/contactentry/$1";
+$route['admin/edit-contact.html/(:any)'] = "contact/admin/formcontact/$1";
+$route['admin/delete-contact.html/(:any)'] = "contact/admin/deletecontact/$1";

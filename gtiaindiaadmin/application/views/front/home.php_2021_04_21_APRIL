@@ -1,0 +1,43 @@
+ 
+
+ 
+ <div class="pds"><!---<a class="hvr-bob" href="#"><img src="<?php //echo $this->config->item('base_url');?>assets/front/images/pds.png"></a>--->
+ </div>
+<?php echo CI_VERSION; ?>
+ 
+<div class="container"> 
+	<div class=" col-md-12">
+	<img class="hbanner" src="<?php echo $this->config->item('base_url');?>assets/images/home.png";>
+	</div>
+	</div>
+	 <div class="clearfix"></div>
+	<div class=" col-md-12">
+	<div class="btns">
+	
+	<ul>
+      
+    <!--<li style="background:#FFFFFF;"><a href="http://localhost/patna/admin">&nbsp;</a></li> 
+       <li style="margin-left:-190px;"><a href="<?php //echo $this->config->item('base_url');?>add_femployee">Project Head Login</a></li>---> 
+         	   
+         <li class="hicon" ><a  class="hicon"  href="<?php echo $this->config->item('base_url');?>userlogin">
+		 <div><img src="<?php echo $this->config->item('base_url');?>assets/images/1b.png"></div>
+		Employee Login</a></li> 
+        <li  class="hicon" style="padding-right:0" ><a   class="hicon" href="<?php echo $this->config->item('base_url');?>admin">
+		 <div><img  src="<?php //echo $this->config->item('base_url');?>assets/images/1c.png"></div>
+		Admin Login
+		</a></li>
+		
+        <li class="hicon" ><a  class="hicon"  href="<?php echo $this->config->item('base_url');?>admin">
+		 <div><img src="<?php //echo $this->config->item('base_url');?>assets/images/1d.png"></div>
+		Manager Login
+		</a></li>
+         		
+        
+        </ul>
+		<div class="clearfix"></div>
+	</div>
+	</div>
+	
+	
+	
+		<div class="clearfix"></div>
